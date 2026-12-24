@@ -4,6 +4,9 @@ up:
 down:
 	docker compose down
 
+prune:
+	docker system prune -a
+
 cert:
 	certbot certonly -d rhythmology.study -d waio.dev
 
